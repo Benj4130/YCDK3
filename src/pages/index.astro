@@ -1,0 +1,175 @@
+---
+import Layout from "../pages/layout.astro";
+import "./global.css";
+---
+
+<Layout title="Young Creatives Denmark">
+  <header class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="container">
+        <nav class="nav">
+          <img src="/images/headlogo.svg" alt="Young Creatives Denmark" class="nav__logo" />
+          <a class="btn btn--dark" href="#contact">Om os</a>
+        </nav>
+
+        <div class="hero__headline">
+          <img src="/images/Logo.svg" alt="Young Creatives Denmark" class="hero__logo" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--scribbles">
+      <div class="scribbles" aria-hidden="true"></div>
+
+      <div class="container">
+        <h2 class="section-title">CREATIVE SHOUT</h2>
+        <p class="lead">
+          Hver torsdag deler vi en Creative Shout på vores Instagram, hvor vi fremhæver talentfulde digitale kreative og giver vores community mulighed for at opdage nye stemmer i branchen. Det er også en chance for dig som kreativ at vise dit
+          arbejde frem og blive set af både andre unge talenter og folk i den etablerede branche. Har du lyst til at være med i en Creative Shout?
+        </p>
+
+        <div class="carousel" aria-label="Projekter">
+          <div class="carousel__viewport" id="projects-carousel" tabindex="0">
+            <div class="carousel__track">
+              <article class="carousel__item">
+                <a class="carousel__link" href="/project-1">
+                  <img src="/public/images/Jack.jpg" alt="portræt af jack" width="800" height="600" />
+                </a>
+                <h3 class="carousel__title">Mød Jack Conradsen</h3>
+                <p class="carousel__text">Animator</p>
+              </article>
+
+              <article class="carousel__item">
+                <a class="carousel__link" href="/project-2">
+                  <img src="/public/images/Mille.jpg" alt="portræt af mille" width="800" height="600" />
+                </a>
+                <h3 class="carousel__title">Mød Mille Jensen</h3>
+                <p class="carousel__text">Multimedie design studerende</p>
+              </article>
+              <article class="carousel__item">
+                <a class="carousel__link" href="/project-4">
+                  <img src="/public/images/Daniella.jpg" alt="portræt af daniella" width="800" height="600" />
+                </a>
+                <h3 class="carousel__title">Daniella Gøtterup</h3>
+                <p class="carousel__text">Grafisk designer</p>
+              </article>
+              <article class="carousel__item">
+                <a class="carousel__link" href="/project-3">
+                  <img src="/public/images/Benjamin.jpg" alt="portræt af benjamin" width="800" height="600" />
+                </a>
+                <h3 class="carousel__title">Mød Benjamin Offersen</h3>
+                <p class="carousel__text">Uddannet So-Me manager</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="carousel__controls">
+            <button class="carousel__btn" type="button" data-dir="-1" aria-controls="projects-carousel">‹</button>
+            <button class="carousel__btn" type="button" data-dir="1" aria-controls="projects-carousel">›</button>
+          </div>
+
+          <script is:inline>
+            const viewport = document.getElementById("projects-carousel");
+            if (viewport) {
+              const btns = viewport.parentElement.parentElement.querySelectorAll("[data-dir]");
+              btns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                  const dir = Number(btn.getAttribute("data-dir"));
+                  viewport.scrollBy({ left: dir * viewport.clientWidth * 0.9, behavior: "smooth" });
+                });
+              });
+            }
+          </script>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Call to action">
+      <div class="band__bg" aria-hidden="true"></div>
+      <div class="container band__content">
+        <img src="/images/underheadlogo.svg" alt="Young Creatives Denmark" class="band__logo" />
+        <a class="btn btn--light" href="#contact">Om os</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h1 class="kicker">Hvem er Young Creatives Denmark?</h1>
+        <p class="lead">
+          Vi er Young Creatives Denmark – et fællesskab og en brobygger for unge kreative, der brænder for digitalt design, multimediedesign og den visuelle branche, og som ønsker at blive set af den etablerede kreative industri. Som frivillig
+          forening arbejder vi for at støtte dig på vejen ind i branchen gennem events, samarbejder og inspirerende talks. Her får du mulighed for at stille spørgsmål, hente inspiration, få sparring og opbygge et stærkt netværk, der kan hjælpe dig
+          videre i din kreative udvikling.
+        </p>
+
+        <div class="feature">
+          <div class="feature__media">
+            <img src="/images/bagom.jpg" alt="Hvem er vi" width="800" height="600" />
+          </div>
+
+          <div>
+            <h3>Mød Vores Team</h3>
+            <p>
+              Mød dream teamet bag Young Creatives Denmark – et passioneret hold af frivillige, der arbejder for at skabe et stærkt og inspirerende fællesskab for unge kreative. Vi brænder for at åbne dørene til den kreative branche og give dig den
+              støtte, sparring og inspiration, du har brug for i din udvikling. Sammen hjælper vi dig med at tage de første skridt mod en fremtid i den kreative industri.
+            </p>
+            <a class="btn btn--dark" href="#contact">læs mere her → </a>
+          </div>
+        </div>
+
+        <div class="feature feature--reverse">
+          <div>
+            <h3>Find Os På Instagram og Facebook</h3>
+            <p>Følg os på sociale medier for at få de seneste opdateringer, indblik i vores team og meget mere gennem vores sociale medier. Du kan finde os både på Instagram og Facebook, hvor vi løbende deler nyt fra Young Creatives Denmark.</p>
+            <a class="btn btn--dark" href="https://www.instagram.com/youngcreativesdenmark/"
+              >Instagram
+              <img src="/public/images/Instagram_icon.png" alt="Instagram" class="btn__icon" />
+            </a>
+
+            <a class="btn btn--dark" href="https://www.facebook.com/youngcreativesdk/?locale=da_DK"
+              >Facebook
+              <img src="/public/images/Facebook.png" alt="Facebook" class="btn__icon" />
+            </a>
+          </div>
+
+          <div class="feature__media">
+            <img src="/public/images/socialemedier.png" alt="socialemedier" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <h4>YOUNG<br />CREATIVES<br />DENMARK</h4>
+            <small>Lorem ipsum dolor sit amet consectetur. Quis senectus felis turpis lorem congue feugiat sagittis dictum.</small>
+          </div>
+
+          <div class="footer__col">
+            <h5>Socials</h5>
+            <a href="https://www.facebook.com/youngcreativesdk/?locale=da_DK"><img src="/public/images/Facebook.png" alt="Facebook" class="btn__icon" />Facebook</a>
+            <a href="https://www.instagram.com/youngcreativesdenmark/"><img src="/public/images/Instagram_icon.png" alt="Instagram" class="btn__icon" />Instagram</a>
+            <a href="https://www.linkedin.com/company/young-creatives-danmark/?originalSubdomain=dk"><img src="/public/images/LinkedIn_icon.png" alt="LinkedIn" class="btn__icon" />LinkedIn</a>
+          </div>
+
+          <div class="footer__col">
+            <h5>Telefon</h5>
+            <a href="tel:+4560914326">60 91 43 26</a>
+
+            <h5 style="margin-top:14px;">Adresse</h5>
+            <small>
+              Jacob Gammelsens Brook,<br />
+              Landskrongade 27, st.<br />
+              2100 København Ø
+            </small>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+</Layout>
